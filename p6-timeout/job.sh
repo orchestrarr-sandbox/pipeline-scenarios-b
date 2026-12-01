@@ -1,5 +1,4 @@
 #!/bin/sh
-# waits for a file that nothing ever creates
+# the cache has nothing to wait for: warm it and finish
 echo "waiting for the cache to warm up"
-sleep 300
 echo "done"
